@@ -296,4 +296,3 @@ Các kết luận giới hạn trong ba môi trường 16 × 16, seed 42–46, 1
 - [Hình và diễn giải video](docs/study16/FIGURES_AND_DEMOS.md)
 - [Mã MAIC gốc và tác giả gốc](https://github.com/hoangvanphi2004/MAIC)
 
-**Ghi nhận:** mã MAIC gốc và các thành phần kế thừa phải được trích dẫn, sử dụng và phân phối theo điều khoản của tác giả tương ứng. Các baseline được nêu theo đúng cấu hình triển khai, không đồng nhất với mọi biến thể trong tài liệu gốc.
